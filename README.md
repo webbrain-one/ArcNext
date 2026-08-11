@@ -1,3 +1,5 @@
+
+
 <p align="center">
   <img src="arcnext.png" width="128" alt="ArcNext logo" />
 </p>
@@ -59,6 +61,7 @@ Electron 41 · React 19 · TypeScript · xterm.js 6 (WebGL) · node-pty · Zusta
 ```bash
 npm install
 npm run dev            # development
+npm run build          # production build
 npm run package        # production DMG (signed + notarized)
 ```
 
